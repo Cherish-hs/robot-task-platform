@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+  <rect width="640" height="480" fill="#0f172a"/>
+  <rect x="40" y="40" width="560" height="400" fill="none" stroke="#3aa6b9" stroke-width="3" stroke-dasharray="10 6"/>
+  <rect x="120" y="150" width="00" height="220" fill="#16a34a" opacity="0.85" rx="12"/>
+  <text x="320" y="280" font-size="42" text-anchor="middle" fill="#ffffff" font-family="Arial" font-weight="bold">bottle</text>
+  <text x="320" y="430" font-size="24" text-anchor="middle" fill="#93c5fd" font-family="Arial">YOLO detection sample</text>
+</svg>
